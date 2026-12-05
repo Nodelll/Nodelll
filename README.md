@@ -25,7 +25,7 @@ Here’s what happened when I changed the camera view in a **600-display test**.
 
 </details>
 
-[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [Read the test method and limitations](https://github.com/Nodelll/display-model-optimizer#performance-tests)
+[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/display-model-optimizer) · [GitHub releases](https://github.com/Nodelll/display-model-optimizer/releases) · [Read the test method and limitations](https://github.com/Nodelll/display-model-optimizer#performance-tests)
 
 ## ArtMap Pen Absolute
 
