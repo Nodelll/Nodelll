@@ -1,24 +1,29 @@
-![Nodelll — code, sound and curiosity](./assets/header.svg)
+# ![Nodelll — Minecraft mods / audio](./assets/studio.svg)
 
-I build client-side Minecraft mods with Java and Fabric. I like figuring out where a frame spends its time, especially in builds packed with custom furniture and decorations. I also write small tools to automate repetitive work.
+Я разрабатываю моды для Minecraft на Java и Fabric. В игре мне интереснее всего разбираться с рендерингом. В музыке люблю весь путь от гитарного риффа до готового бита.
 
-Away from the editor, I play guitar, make beats and work on sound design.
+## Что меняется, когда игрок отворачивается от витрины?
 
-## Display Model Optimizer
+В Minecraft витрину можно собрать из десятков отдельных моделей предметов и блоков. Даже когда декорации уходят из кадра, клиент может тратить время на их подготовку. Такую работу я исследую в **[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer)**. Мод учитывает границы моделей при проверке видимости и повторно использует геометрию блоков.
 
-A piece of custom furniture in Minecraft can use several `item_display` and `block_display` entities. My mod cuts down the work the client does to draw them. It reuses geometry for supported block models and skips displays outside the camera’s view.
+Для замеров я собрал сцену из **300 моделей предметов и 300 моделей блоков**. Вот средний FPS с шейдерами Complementary Unbound на пресете High. В обоих режимах дальность отображения одинаковая.
 
-I tested it in a scene with **600 displays** split evenly between items and blocks. The benchmark covers the same scene with shaders on and off.
+| Где находятся модели | Мод выключен | Мод включён |
+| --- | ---: | ---: |
+| Перед камерой | 111,3 FPS | 114,5 FPS |
+| За спиной игрока | 180,8 FPS | 325,9 FPS |
+| За непрозрачной стеной | 117,2 FPS | 165,3 FPS |
+| За стеклом | 114,9 FPS | 117,2 FPS |
 
-[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [See the benchmark results](https://github.com/Nodelll/display-model-optimizer#performance-tests) · [Browse the source](https://github.com/Nodelll/display-model-optimizer)
+[Скачать мод](https://github.com/Nodelll/display-model-optimizer/releases) · [Условия теста и результаты без шейдеров](https://github.com/Nodelll/display-model-optimizer#performance-tests) · [Документация на русском](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)
 
 <details>
-<summary><strong>На русском</strong></summary>
+<summary><strong>English</strong></summary>
 
-Я пишу клиентские моды для Minecraft на Java и Fabric. Люблю разбираться, на что уходит время при отрисовке кадра, и автоматизировать рутинные задачи. Ещё играю на гитаре, пишу биты и занимаюсь саунд-дизайном.
+I make client-side Minecraft mods with Java and Fabric. Outside Minecraft, I play guitar and produce beats.
 
-**Display Model Optimizer** я сделал для мест, где много декора, например для залов с витринами и кастомной мебелью. Мод повторно использует геометрию блочных моделей и пропускает объекты за пределами кадра. Для тестов я использовал сцену с 300 моделями предметов и 300 моделями блоков. Замеры проводил с шейдерами и без них.
+**Display Model Optimizer** explores how much work the client still does after a player turns away from a display. The mod uses model bounds to check visibility and caches block geometry. In my 600-display test with Complementary Unbound on High, enabling the mod raised average FPS from 180.8 to 325.9 with the displays behind the camera. Facing them, the same comparison was 111.3 to 114.5 FPS.
 
-[Скачать мод](https://github.com/Nodelll/display-model-optimizer/releases) · [Документация на русском](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)
+[Download](https://github.com/Nodelll/display-model-optimizer/releases) · [Read the benchmark and its limitations](https://github.com/Nodelll/display-model-optimizer#performance-tests)
 
 </details>
