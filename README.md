@@ -29,7 +29,7 @@ Here’s what happened when I changed the camera view in a **600-display test**.
 
 ## ArtMap Pen Absolute
 
-My fork of an experimental Fabric mod for drawing on an ArtMap canvas with a One by Wacom CTL-472-S on Windows. At the easel, aim at each corner and press <kbd>F6</kbd> to mark it. Press <kbd>F8</kbd> to switch to the pen, hover to aim, then touch the tablet to draw.
+My fork of an experimental Fabric mod for drawing on an ArtMap canvas with a One by Wacom on Windows. At the easel, aim at each corner and press <kbd>F6</kbd> to mark it. Press <kbd>F8</kbd> to switch to the pen, hover to aim, then touch the tablet to draw.
 
 [Browse the fork](https://github.com/Nodelll/Minecraft-wacom-integration) · [Hardware test checklist (RU)](https://github.com/Nodelll/Minecraft-wacom-integration/blob/main/TESTING.md)
 
@@ -40,6 +40,6 @@ My fork of an experimental Fabric mod for drawing on an ArtMap canvas with a One
 
 **[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)** помогает клиенту пропускать модели за пределами кадра и повторно использовать геометрию блоков. В сцене с 600 моделями на RTX 3070 с шейдерами Complementary Unbound на High средний FPS вырос со 180,8 до 325,9, когда модели были за спиной. При взгляде на них — со 111,3 до 114,5. Дальность отображения в обоих случаях была одинаковой.
 
-**[ArtMap Pen Absolute](https://github.com/Nodelll/Minecraft-wacom-integration)** — мой форк экспериментального мода для рисования пером на холсте ArtMap. У мольберта отмечаешь четыре угла холста, наводишь перо и касаешься планшета, чтобы провести линию. Альфа рассчитана на One by Wacom CTL-472-S под Windows.
+**[ArtMap Pen Absolute](https://github.com/Nodelll/Minecraft-wacom-integration)** — мой форк экспериментального мода для рисования пером на холсте ArtMap. У мольберта отмечаешь четыре угла холста, наводишь перо и касаешься планшета, чтобы провести линию. Альфа рассчитана на One by Wacom под Windows.
 
 </details>
