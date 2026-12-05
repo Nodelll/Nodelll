@@ -1,29 +1,28 @@
-# ![Nodelll — Minecraft mods / audio](./assets/studio.svg)
+# ![Nodelll — Minecraft mods and music](./assets/profile.svg)
 
-Я разрабатываю моды для Minecraft на Java и Fabric. В игре мне интереснее всего разбираться с рендерингом. В музыке люблю весь путь от гитарного риффа до готового бита.
+I write client-side Minecraft mods in Java with Fabric. I’m especially interested in what the game spends a frame drawing and how to measure it. Outside Minecraft, I play guitar and make beats.
 
-## Что меняется, когда игрок отворачивается от витрины?
+## Display Model Optimizer
 
-В Minecraft витрину можно собрать из десятков отдельных моделей предметов и блоков. Даже когда декорации уходят из кадра, клиент может тратить время на их подготовку. Такую работу я исследую в **[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer)**. Мод учитывает границы моделей при проверке видимости и повторно использует геометрию блоков.
+A shop window built from hundreds of item and block displays can keep the renderer busy even after you turn around. Display Model Optimizer checks which models are in view and reuses block geometry across frames.
 
-Для замеров я собрал сцену из **300 моделей предметов и 300 моделей блоков**. Вот средний FPS с шейдерами Complementary Unbound на пресете High. В обоих режимах дальность отображения одинаковая.
+I tested a scene with **600 displays** on an RTX 3070 using Complementary Unbound on High. With the displays behind the camera, enabling the mod raised average FPS from **180.8 to 325.9**. When I turned to face them, the gain was smaller, from **111.3 to 114.5**. I kept the display distance the same throughout.
 
-| Где находятся модели | Мод выключен | Мод включён |
-| --- | ---: | ---: |
-| Перед камерой | 111,3 FPS | 114,5 FPS |
-| За спиной игрока | 180,8 FPS | 325,9 FPS |
-| За непрозрачной стеной | 117,2 FPS | 165,3 FPS |
-| За стеклом | 114,9 FPS | 117,2 FPS |
+[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [Explore the benchmarks](https://github.com/Nodelll/display-model-optimizer#performance-tests)
 
-[Скачать мод](https://github.com/Nodelll/display-model-optimizer/releases) · [Условия теста и результаты без шейдеров](https://github.com/Nodelll/display-model-optimizer#performance-tests) · [Документация на русском](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)
+## ArtMap Pen Absolute
+
+This experimental Fabric mod lets you use a Wacom pen on an in-game ArtMap canvas. Calibrate the four corners once you’re at the easel, hover to aim, and touch the tablet to draw. The alpha targets the One by Wacom CTL-472-S on Windows.
+
+[Browse my fork](https://github.com/Nodelll/Minecraft-wacom-integration) · [Hardware test checklist (RU)](https://github.com/Nodelll/Minecraft-wacom-integration/blob/main/TESTING.md)
 
 <details>
-<summary><strong>English</strong></summary>
+<summary>Прочитать по-русски</summary>
 
-I make client-side Minecraft mods with Java and Fabric. Outside Minecraft, I play guitar and produce beats.
+Я пишу клиентские моды для Minecraft на Java и Fabric. Мне интересно, на что игра тратит время при отрисовке кадра и как это измерить. Ещё я играю на гитаре и пишу биты.
 
-**Display Model Optimizer** explores how much work the client still does after a player turns away from a display. The mod uses model bounds to check visibility and caches block geometry. In my 600-display test with Complementary Unbound on High, enabling the mod raised average FPS from 180.8 to 325.9 with the displays behind the camera. Facing them, the same comparison was 111.3 to 114.5 FPS.
+**[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)** помогает клиенту пропускать модели за пределами кадра и повторно использовать геометрию блоков. В сцене с 600 моделями на RTX 3070 с шейдерами Complementary Unbound на High средний FPS вырос со 180,8 до 325,9, когда модели были за спиной. При взгляде на них — со 111,3 до 114,5. Дальность отображения в обоих случаях была одинаковой.
 
-[Download](https://github.com/Nodelll/display-model-optimizer/releases) · [Read the benchmark and its limitations](https://github.com/Nodelll/display-model-optimizer#performance-tests)
+**[ArtMap Pen Absolute](https://github.com/Nodelll/Minecraft-wacom-integration)** — мой форк экспериментального мода для рисования пером на холсте ArtMap. У мольберта отмечаешь четыре угла холста, наводишь перо и касаешься планшета, чтобы провести линию. Альфа рассчитана на One by Wacom CTL-472-S под Windows.
 
 </details>
