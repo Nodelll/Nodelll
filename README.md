@@ -1,20 +1,37 @@
 # ![Nodelll — Minecraft mods and music](./assets/studio-banner.webp)
 
-I write client-side Minecraft mods in Java with Fabric. I’m especially interested in what the game spends a frame drawing and how to measure it. Outside Minecraft, I play guitar and make beats.
+I build client-side Minecraft mods with Java and Fabric. I like figuring out where a frame goes when a build fills up with models. When I’m away from Minecraft, I play guitar and make beats.
 
 ## Display Model Optimizer
 
-A shop window built from hundreds of item and block displays can keep the renderer busy even after you turn around. Display Model Optimizer checks which models are in view and reuses block geometry across frames.
+A shop window can contain hundreds of item and block displays. My mod checks which models are in view and reuses block geometry so the client spends less time preparing each frame.
 
-I tested a scene with **600 displays** on an RTX 3070 using Complementary Unbound on High. With the displays behind the camera, enabling the mod raised average FPS from **180.8 to 325.9**. When I turned to face them, the gain was smaller, from **111.3 to 114.5**. I kept the display distance the same throughout.
+Here’s what happened when I changed the camera view in a **600-display test**. I used an RTX 3070 at 1080p with Complementary Unbound on High and kept the same display distance throughout.
 
-[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [Explore the benchmarks](https://github.com/Nodelll/display-model-optimizer#performance-tests)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmark-dark.svg">
+  <img src="./assets/benchmark-light.svg" width="720" alt="Average FPS with the mod off and on. Facing the displays, 111.3 to 114.5. Looking away, 180.8 to 325.9. Behind a wall, 117.2 to 165.3. Behind glass, 114.9 to 117.2.">
+</picture>
+
+<details>
+<summary>Compare the same four views without shaders</summary>
+
+| Camera view | Mod off · FPS | Mod on · FPS |
+| --- | ---: | ---: |
+| Facing the displays | 292.9 | 304.2 |
+| Looking away | 1022.7 | 1251.7 |
+| Displays behind a wall | 293.4 | 639.8 |
+| Displays behind glass | 288.2 | 298.4 |
+
+</details>
+
+[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [Read the test method and limitations](https://github.com/Nodelll/display-model-optimizer#performance-tests)
 
 ## ArtMap Pen Absolute
 
-This experimental Fabric mod lets you use a Wacom pen on an in-game ArtMap canvas. Calibrate the four corners once you’re at the easel, hover to aim, and touch the tablet to draw. The alpha targets the One by Wacom CTL-472-S on Windows.
+My fork of an experimental Fabric mod for drawing on an ArtMap canvas with a One by Wacom CTL-472-S on Windows. At the easel, aim at each corner and press <kbd>F6</kbd> to mark it. Press <kbd>F8</kbd> to switch to the pen, hover to aim, then touch the tablet to draw.
 
-[Browse my fork](https://github.com/Nodelll/Minecraft-wacom-integration) · [Hardware test checklist (RU)](https://github.com/Nodelll/Minecraft-wacom-integration/blob/main/TESTING.md)
+[Browse the fork](https://github.com/Nodelll/Minecraft-wacom-integration) · [Hardware test checklist (RU)](https://github.com/Nodelll/Minecraft-wacom-integration/blob/main/TESTING.md)
 
 <details>
 <summary>Прочитать по-русски</summary>
