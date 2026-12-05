@@ -1,4 +1,4 @@
-# ![Nodelll — Minecraft mods and music](./assets/profile.svg)
+# ![Nodelll — Minecraft mods and music](./assets/studio-banner.webp)
 
 I write client-side Minecraft mods in Java with Fabric. I’m especially interested in what the game spends a frame drawing and how to measure it. Outside Minecraft, I play guitar and make beats.
 
