@@ -1,56 +1,24 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Nodelll/Nodelll/main/assets/header.svg" alt="Nodelll — code, sound and curiosity" width="100%" />
+![Nodelll — code, sound and curiosity](./assets/header.svg)
 
-  <br />
+I build client-side Minecraft mods with Java and Fabric. I like figuring out where a frame spends its time, especially in builds packed with custom furniture and decorations. I also write small tools to automate repetitive work.
 
-  <a href="https://github.com/Nodelll?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-8C78F8?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" /></a>
-</div>
+Away from the editor, I play guitar, make beats and work on sound design.
 
-## Hey, I'm Nodelll 👋
+## Display Model Optimizer
 
-I enjoy making software **faster, more practical, and a little more delightful to use**. Right now, I'm especially interested in **Minecraft client-side modding**, rendering optimizations, and tools that automate repetitive work.
+A piece of custom furniture in Minecraft can use several `item_display` and `block_display` entities. My mod cuts down the work the client does to draw them. It reuses geometry for supported block models and skips displays outside the camera’s view.
 
-Away from the code editor, I'm into **music production, sound design, and audio engineering**. I like the space where technical problem-solving and creativity meet.
+I tested it in a scene with **600 displays** split evenly between items and blocks. The benchmark covers the same scene with shaders on and off.
 
-### Things I like working on
-
-- 🧩 **Game modding** — building useful features and quality-of-life improvements.
-- ⚡ **Performance** — profiling bottlenecks, caching work, and reducing unnecessary rendering.
-- 🛠️ **Automation** — turning repetitive tasks into small, reliable tools.
-- 🎧 **Audio** — producing music and exploring how sound is made.
-
-## Featured project
-
-<a href="https://github.com/Nodelll/display-model-optimizer">
-  <img src="https://raw.githubusercontent.com/Nodelll/Nodelll/main/assets/dmo-card.svg" alt="Display Model Optimizer — Minecraft rendering optimization mod" width="100%" />
-</a>
-
-**[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer)** is a client-side Fabric mod that reduces repeated rendering work for Minecraft's `item_display` and `block_display` entities. It includes model caching, draw-group optimizations, configurable display distance, and visibility culling.
-
-[**Source code**](https://github.com/Nodelll/display-model-optimizer) · [**Download releases**](https://github.com/Nodelll/display-model-optimizer/releases) · [**Read the documentation**](https://github.com/Nodelll/display-model-optimizer#readme)
-
-## Tools & technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Java-171B2F?style=flat-square&logo=openjdk&logoColor=F5F5FF" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-171B2F?style=flat-square&logo=python&logoColor=F5F5FF" alt="Python" />
-  <img src="https://img.shields.io/badge/Fabric%20Modding-171B2F?style=flat-square" alt="Fabric Modding" />
-  <img src="https://img.shields.io/badge/Git-171B2F?style=flat-square&logo=git&logoColor=F5F5FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-171B2F?style=flat-square&logo=github&logoColor=F5F5FF" alt="GitHub" />
-</p>
+[Download the mod](https://github.com/Nodelll/display-model-optimizer/releases) · [See the benchmark results](https://github.com/Nodelll/display-model-optimizer#performance-tests) · [Browse the source](https://github.com/Nodelll/display-model-optimizer)
 
 <details>
 <summary><strong>На русском</strong></summary>
 
-Привет! Я **Nodelll**. Мне интересно разрабатывать полезные инструменты, модификации Minecraft на Fabric и оптимизировать производительность — в первую очередь рендеринг и клиентскую часть игры.
+Я пишу клиентские моды для Minecraft на Java и Fabric. Люблю разбираться, на что уходит время при отрисовке кадра, и автоматизировать рутинные задачи. Ещё играю на гитаре, пишу биты и занимаюсь саунд-дизайном.
 
-Также увлекаюсь созданием музыки, саунд-дизайном и звукорежиссурой. Мой открытый проект **[Display Model Optimizer](https://github.com/Nodelll/display-model-optimizer)** помогает уменьшать лишнюю работу при отрисовке `item_display` и `block_display`.
+**Display Model Optimizer** я сделал для мест, где много декора, например для залов с витринами и кастомной мебелью. Мод повторно использует геометрию блочных моделей и пропускает объекты за пределами кадра. Для тестов я использовал сцену с 300 моделями предметов и 300 моделями блоков. Замеры проводил с шейдерами и без них.
 
+[Скачать мод](https://github.com/Nodelll/display-model-optimizer/releases) · [Документация на русском](https://github.com/Nodelll/display-model-optimizer/blob/main/README.ru.md)
 
 </details>
-
----
-
-<div align="center">
-  <sub>Built with curiosity, tuned for performance. · <a href="https://github.com/Nodelll">@Nodelll</a></sub>
-</div>
